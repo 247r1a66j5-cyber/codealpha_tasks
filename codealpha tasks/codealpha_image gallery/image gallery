@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="gallery-app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Image Gallery</p>
+        <h1>Creative photo collection</h1>
+        <p>Browse by category, enjoy smooth transitions, and open photos in a clean lightbox.</p>
+      </div>
+      <div class="controls">
+        <button id="prevBtn" class="nav-btn">Prev</button>
+        <button id="nextBtn" class="nav-btn">Next</button>
+      </div>
+    </header>
+
+    <section class="filters" aria-label="Image categories">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="architecture">Architecture</button>
+      <button class="filter-btn" data-filter="food">Food</button>
+      <button class="filter-btn" data-filter="travel">Travel</button>
+    </section>
+
+    <section class="gallery" id="gallery"></section>
+  </div>
+
+  <div class="lightbox hidden" id="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+      <img id="lightboxImage" alt="Expanded gallery image" />
+      <div class="lightbox-meta">
+        <h2 id="lightboxTitle"></h2>
+        <p id="lightboxCaption"></p>
+      </div>
+      <div class="lightbox-actions">
+        <button id="lightboxPrev" class="nav-btn">Prev</button>
+        <button id="lightboxNext" class="nav-btn">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
